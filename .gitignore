@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# generated data and outputs (archived separately)
+data/optionC/train/
+data/optionC/test/
+data/optionC/test_p15/
+data/optionC/candidates/
+data/optionC/*.log
+runs/
+results/
+*.npz

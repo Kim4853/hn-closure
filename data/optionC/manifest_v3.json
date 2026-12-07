@@ -1,0 +1,1744 @@
+{
+  "args": {
+    "root": "data/optionC",
+    "extra_mixture": 16,
+    "seed": 20261108,
+    "workers": 16
+  },
+  "split": "by sample",
+  "trajectories": [
+    {
+      "id": "mixture_00",
+      "family": "mixture",
+      "params": {
+        "a_rho": 0.17197886568654663,
+        "a_g": 0.10177966472273937,
+        "w_x": 0.5763212387071813,
+        "w_y": 0.5830269922000486,
+        "k": 1,
+        "phi_x": 0.33001368371273315,
+        "phi_y": 3.2941575736601534
+      },
+      "sigma": 14.202727825593744,
+      "split": "train",
+      "n": 25,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/mixture_00/solution_snapshots.npz"
+    },
+    {
+      "id": "mixture_01",
+      "family": "mixture",
+      "params": {
+        "a_rho": 0.28139567147317357,
+        "a_g": 0.189165528371846,
+        "w_x": 0.31623704395173285,
+        "w_y": 0.34820351877467637,
+        "k": 2,
+        "phi_x": 5.327617020434734,
+        "phi_y": 1.4114565475807914
+      },
+      "sigma": 14.212681205342468,
+      "split": "train",
+      "n": 25,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/mixture_01/solution_snapshots.npz"
+    },
+    {
+      "id": "mixture_02",
+      "family": "mixture",
+      "params": {
+        "a_rho": 0.27117958367446254,
+        "a_g": 0.11720638967099065,
+        "w_x": 0.439209229831221,
+        "w_y": 0.38888786137455333,
+        "k": 2,
+        "phi_x": 1.7853534326057876,
+        "phi_y": 4.358051373930673
+      },
+      "sigma": 12.215319974772417,
+      "split": "train",
+      "n": 25,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/mixture_02/solution_snapshots.npz"
+    },
+    {
+      "id": "mixture_03",
+      "family": "mixture",
+      "params": {
+        "a_rho": 0.1767346233250559,
+        "a_g": 0.10771586679220786,
+        "w_x": 0.372597744506786,
+        "w_y": 0.5952305297289849,
+        "k": 1,
+        "phi_x": 3.745613458587341,
+        "phi_y": 1.697704881068212
+      },
+      "sigma": 1.8037396054462798,
+      "split": "train",
+      "n": 25,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/mixture_03/solution_snapshots.npz"
+    },
+    {
+      "id": "mixture_04",
+      "family": "mixture",
+      "params": {
+        "a_rho": 0.28411987694578433,
+        "a_g": 0.1452774800659141,
+        "w_x": 0.4192480364595345,
+        "w_y": 0.37105179512983333,
+        "k": 2,
+        "phi_x": 1.545356384216844,
+        "phi_y": 5.314383424911799
+      },
+      "sigma": 1.7788972711318813,
+      "split": "train",
+      "n": 25,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/mixture_04/solution_snapshots.npz"
+    },
+    {
+      "id": "mixture_05",
+      "family": "mixture",
+      "params": {
+        "a_rho": 0.16183617796061403,
+        "a_g": 0.1965368478238752,
+        "w_x": 0.5888445154809121,
+        "w_y": 0.3993902150820987,
+        "k": 1,
+        "phi_x": 2.8299226686852355,
+        "phi_y": 1.2369835907055402
+      },
+      "sigma": 3.316513979574215,
+      "split": "train",
+      "n": 25,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/mixture_05/solution_snapshots.npz"
+    },
+    {
+      "id": "mixture_06",
+      "family": "mixture",
+      "params": {
+        "a_rho": 0.17096616711044182,
+        "a_g": 0.1673902960359957,
+        "w_x": 0.5653695477065319,
+        "w_y": 0.4375192917119839,
+        "k": 1,
+        "phi_x": 3.5193809464954224,
+        "phi_y": 1.595721379718634
+      },
+      "sigma": 13.435329154416719,
+      "split": "train",
+      "n": 25,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/mixture_06/solution_snapshots.npz"
+    },
+    {
+      "id": "mixture_07",
+      "family": "mixture",
+      "params": {
+        "a_rho": 0.26710009220167175,
+        "a_g": 0.1264179781807331,
+        "w_x": 0.5550299972998036,
+        "w_y": 0.5343307176120092,
+        "k": 1,
+        "phi_x": 4.175178377476256,
+        "phi_y": 1.6169388529169735
+      },
+      "sigma": 3.9406616604019056,
+      "split": "train",
+      "n": 25,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/mixture_07/solution_snapshots.npz"
+    },
+    {
+      "id": "mixture_08",
+      "family": "mixture",
+      "params": {
+        "a_rho": 0.27608475235587493,
+        "a_g": 0.16392370886574953,
+        "w_x": 0.5362395727402591,
+        "w_y": 0.5106296001619612,
+        "k": 2,
+        "phi_x": 2.193482181979934,
+        "phi_y": 5.164976970950238
+      },
+      "sigma": 2.1567427590295827,
+      "split": "train",
+      "n": 25,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/mixture_08/solution_snapshots.npz"
+    },
+    {
+      "id": "mixture_09",
+      "family": "mixture",
+      "params": {
+        "a_rho": 0.16271578958483465,
+        "a_g": 0.11397799639468217,
+        "w_x": 0.48453841565252104,
+        "w_y": 0.5995854929413744,
+        "k": 1,
+        "phi_x": 0.7356998999234629,
+        "phi_y": 5.277030207331128
+      },
+      "sigma": 7.189648537753831,
+      "split": "train",
+      "n": 25,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/mixture_09/solution_snapshots.npz"
+    },
+    {
+      "id": "mixture_10",
+      "family": "mixture",
+      "params": {
+        "a_rho": 0.2914480726637688,
+        "a_g": 0.11020441158971517,
+        "w_x": 0.41118217569840987,
+        "w_y": 0.59343627804103,
+        "k": 1,
+        "phi_x": 2.1583705793806036,
+        "phi_y": 4.247086828189152
+      },
+      "sigma": 1.5635511634869874,
+      "split": "train",
+      "n": 25,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/mixture_10/solution_snapshots.npz"
+    },
+    {
+      "id": "mixture_11",
+      "family": "mixture",
+      "params": {
+        "a_rho": 0.20909967192413206,
+        "a_g": 0.1960052458888563,
+        "w_x": 0.37116475311351316,
+        "w_y": 0.5228788702984966,
+        "k": 1,
+        "phi_x": 5.952100704937799,
+        "phi_y": 3.3091529663035546
+      },
+      "sigma": 1.0131091521470614,
+      "split": "train",
+      "n": 25,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/mixture_11/solution_snapshots.npz"
+    },
+    {
+      "id": "mixture_12",
+      "family": "mixture",
+      "params": {
+        "a_rho": 0.21990057637564536,
+        "a_g": 0.16389039170677355,
+        "w_x": 0.5001629800275854,
+        "w_y": 0.5920195186150943,
+        "k": 1,
+        "phi_x": 2.9530130542995705,
+        "phi_y": 0.3771051832598306
+      },
+      "sigma": 0.501892869067815,
+      "split": "train",
+      "n": 25,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/mixture_12/solution_snapshots.npz"
+    },
+    {
+      "id": "mixture_13",
+      "family": "mixture",
+      "params": {
+        "a_rho": 0.26597060498365505,
+        "a_g": 0.19704408413703878,
+        "w_x": 0.3226538537447265,
+        "w_y": 0.5637582266194345,
+        "k": 2,
+        "phi_x": 1.8570626381990527,
+        "phi_y": 3.644468079738481
+      },
+      "sigma": 7.245776371961135,
+      "split": "train",
+      "n": 25,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/mixture_13/solution_snapshots.npz"
+    },
+    {
+      "id": "mixture_14",
+      "family": "mixture",
+      "params": {
+        "a_rho": 0.2975343908150348,
+        "a_g": 0.1511438759972654,
+        "w_x": 0.5808865036637139,
+        "w_y": 0.5518602154569572,
+        "k": 2,
+        "phi_x": 4.638687484408905,
+        "phi_y": 1.9749424594744869
+      },
+      "sigma": 1.9659853724073524,
+      "split": "train",
+      "n": 25,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/mixture_14/solution_snapshots.npz"
+    },
+    {
+      "id": "mixture_15",
+      "family": "mixture",
+      "params": {
+        "a_rho": 0.2168329972224558,
+        "a_g": 0.1085075785291946,
+        "w_x": 0.3574667987227619,
+        "w_y": 0.5448134022596309,
+        "k": 2,
+        "phi_x": 5.788274534248993,
+        "phi_y": 1.121413596155295
+      },
+      "sigma": 2.438979101132044,
+      "split": "train",
+      "n": 25,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/mixture_15/solution_snapshots.npz"
+    },
+    {
+      "id": "blob_00",
+      "family": "blob",
+      "params": {
+        "A": 0.3905160070878236,
+        "w": 0.06182126352340969,
+        "x_c": [
+          0.52675923533462,
+          0.42563611834521387
+        ]
+      },
+      "sigma": 2.752019941276411,
+      "split": "train",
+      "n": 50,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/blob_00/solution_snapshots.npz"
+    },
+    {
+      "id": "blob_01",
+      "family": "blob",
+      "params": {
+        "A": 0.5393270692627697,
+        "w": 0.07296193489107983,
+        "x_c": [
+          0.5457138174508421,
+          0.3931716752476206
+        ]
+      },
+      "sigma": 4.08337724724618,
+      "split": "train",
+      "n": 50,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/blob_01/solution_snapshots.npz"
+    },
+    {
+      "id": "blob_02",
+      "family": "blob",
+      "params": {
+        "A": 0.3418648168770018,
+        "w": 0.091108568628392,
+        "x_c": [
+          0.39263659504072207,
+          0.35376391114308287
+        ]
+      },
+      "sigma": 3.734051271201436,
+      "split": "train",
+      "n": 50,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/blob_02/solution_snapshots.npz"
+    },
+    {
+      "id": "blob_03",
+      "family": "blob",
+      "params": {
+        "A": 0.35779943345476134,
+        "w": 0.08837489133914354,
+        "x_c": [
+          0.6084859260068303,
+          0.5297882660827539
+        ]
+      },
+      "sigma": 0.8669307799978269,
+      "split": "train",
+      "n": 50,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/blob_03/solution_snapshots.npz"
+    },
+    {
+      "id": "blob_04",
+      "family": "blob",
+      "params": {
+        "A": 0.4014701976700144,
+        "w": 0.06322983274386981,
+        "x_c": [
+          0.6609484748712458,
+          0.5334649752028964
+        ]
+      },
+      "sigma": 4.712662341658787,
+      "split": "train",
+      "n": 50,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/blob_04/solution_snapshots.npz"
+    },
+    {
+      "id": "blob_05",
+      "family": "blob",
+      "params": {
+        "A": 0.3252796835670853,
+        "w": 0.07530008977460421,
+        "x_c": [
+          0.6748140814594018,
+          0.5425809897889613
+        ]
+      },
+      "sigma": 1.3528545892642307,
+      "split": "train",
+      "n": 50,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/blob_05/solution_snapshots.npz"
+    },
+    {
+      "id": "blob_06",
+      "family": "blob",
+      "params": {
+        "A": 0.6195023698387694,
+        "w": 0.0931854378248437,
+        "x_c": [
+          0.607520040065587,
+          0.3394520471108176
+        ]
+      },
+      "sigma": 1.0718389505495685,
+      "split": "train",
+      "n": 50,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/blob_06/solution_snapshots.npz"
+    },
+    {
+      "id": "blob_07",
+      "family": "blob",
+      "params": {
+        "A": 0.6489792119365316,
+        "w": 0.08360230494105836,
+        "x_c": [
+          0.32356622879324853,
+          0.5100775509125411
+        ]
+      },
+      "sigma": 0.6087401127181399,
+      "split": "train",
+      "n": 50,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/blob_07/solution_snapshots.npz"
+    },
+    {
+      "id": "blob_08",
+      "family": "blob",
+      "params": {
+        "A": 0.434057124353949,
+        "w": 0.08326277061840853,
+        "x_c": [
+          0.39906779465084674,
+          0.6272010224496463
+        ]
+      },
+      "sigma": 7.516424077192566,
+      "split": "train",
+      "n": 50,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/blob_08/solution_snapshots.npz"
+    },
+    {
+      "id": "blob_09",
+      "family": "blob",
+      "params": {
+        "A": 0.3121672192186909,
+        "w": 0.0955618434524012,
+        "x_c": [
+          0.5821891077775936,
+          0.5895568718857012
+        ]
+      },
+      "sigma": 1.9450619732059362,
+      "split": "train",
+      "n": 50,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/blob_09/solution_snapshots.npz"
+    },
+    {
+      "id": "blob_10",
+      "family": "blob",
+      "params": {
+        "A": 0.5185408208902169,
+        "w": 0.06702708223002105,
+        "x_c": [
+          0.5405582823680867,
+          0.6876291369458913
+        ]
+      },
+      "sigma": 3.4448331940985892,
+      "split": "train",
+      "n": 50,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/blob_10/solution_snapshots.npz"
+    },
+    {
+      "id": "blob_11",
+      "family": "blob",
+      "params": {
+        "A": 0.463782759962218,
+        "w": 0.09606774394865578,
+        "x_c": [
+          0.6674174816613625,
+          0.5337578461116987
+        ]
+      },
+      "sigma": 2.597653782456142,
+      "split": "train",
+      "n": 50,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/blob_11/solution_snapshots.npz"
+    },
+    {
+      "id": "blob_12",
+      "family": "blob",
+      "params": {
+        "A": 0.5339554054805563,
+        "w": 0.07826764491311733,
+        "x_c": [
+          0.608527162141113,
+          0.3279566494324825
+        ]
+      },
+      "sigma": 1.953040223871681,
+      "split": "train",
+      "n": 50,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/blob_12/solution_snapshots.npz"
+    },
+    {
+      "id": "blob_13",
+      "family": "blob",
+      "params": {
+        "A": 0.599608395275536,
+        "w": 0.0855578969430834,
+        "x_c": [
+          0.4784553529708624,
+          0.3109362368528665
+        ]
+      },
+      "sigma": 4.852847089207413,
+      "split": "train",
+      "n": 50,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/blob_13/solution_snapshots.npz"
+    },
+    {
+      "id": "blob_14",
+      "family": "blob",
+      "params": {
+        "A": 0.6773991758565204,
+        "w": 0.07665450166790677,
+        "x_c": [
+          0.47361436797913714,
+          0.60127423895369
+        ]
+      },
+      "sigma": 1.8429052949798423,
+      "split": "train",
+      "n": 50,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/blob_14/solution_snapshots.npz"
+    },
+    {
+      "id": "blob_15",
+      "family": "blob",
+      "params": {
+        "A": 0.6048438094122374,
+        "w": 0.06305812059012521,
+        "x_c": [
+          0.6533154306342365,
+          0.46807772102008527
+        ]
+      },
+      "sigma": 12.017605228615997,
+      "split": "train",
+      "n": 50,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/blob_15/solution_snapshots.npz"
+    },
+    {
+      "id": "ring_00",
+      "family": "ring",
+      "params": {
+        "A": 0.5856123461913286,
+        "r0": 0.24973788169729172,
+        "w": 0.04931161832668502,
+        "x_c": [
+          0.5,
+          0.5
+        ]
+      },
+      "sigma": 16.333326445342827,
+      "split": "train",
+      "n": 50,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/ring_00/solution_snapshots.npz"
+    },
+    {
+      "id": "ring_01",
+      "family": "ring",
+      "params": {
+        "A": 0.41714907834983156,
+        "r0": 0.22718167879357978,
+        "w": 0.04256962131661542,
+        "x_c": [
+          0.5,
+          0.5
+        ]
+      },
+      "sigma": 8.272269151192553,
+      "split": "train",
+      "n": 50,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/ring_01/solution_snapshots.npz"
+    },
+    {
+      "id": "ring_02",
+      "family": "ring",
+      "params": {
+        "A": 0.6890071840204011,
+        "r0": 0.24771752670279118,
+        "w": 0.04973998009002938,
+        "x_c": [
+          0.5,
+          0.5
+        ]
+      },
+      "sigma": 0.5336782024822992,
+      "split": "train",
+      "n": 50,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/ring_02/solution_snapshots.npz"
+    },
+    {
+      "id": "ring_03",
+      "family": "ring",
+      "params": {
+        "A": 0.5055788816733158,
+        "r0": 0.23066070481849466,
+        "w": 0.04796026390952811,
+        "x_c": [
+          0.5,
+          0.5
+        ]
+      },
+      "sigma": 1.8592338651600913,
+      "split": "train",
+      "n": 50,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/ring_03/solution_snapshots.npz"
+    },
+    {
+      "id": "ring_04",
+      "family": "ring",
+      "params": {
+        "A": 0.5247339461781622,
+        "r0": 0.26891189932199705,
+        "w": 0.050747656415923034,
+        "x_c": [
+          0.5,
+          0.5
+        ]
+      },
+      "sigma": 9.089732113917922,
+      "split": "train",
+      "n": 50,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/ring_04/solution_snapshots.npz"
+    },
+    {
+      "id": "ring_05",
+      "family": "ring",
+      "params": {
+        "A": 0.5770354488031946,
+        "r0": 0.21680207061421153,
+        "w": 0.048854268382707705,
+        "x_c": [
+          0.5,
+          0.5
+        ]
+      },
+      "sigma": 3.755945854913273,
+      "split": "train",
+      "n": 50,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/ring_05/solution_snapshots.npz"
+    },
+    {
+      "id": "ring_06",
+      "family": "ring",
+      "params": {
+        "A": 0.36935262928554946,
+        "r0": 0.20899040106404587,
+        "w": 0.049533354941716484,
+        "x_c": [
+          0.5,
+          0.5
+        ]
+      },
+      "sigma": 12.461752457441865,
+      "split": "train",
+      "n": 50,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/ring_06/solution_snapshots.npz"
+    },
+    {
+      "id": "ring_07",
+      "family": "ring",
+      "params": {
+        "A": 0.6732738684390396,
+        "r0": 0.22113698026152395,
+        "w": 0.047651523402816975,
+        "x_c": [
+          0.5,
+          0.5
+        ]
+      },
+      "sigma": 8.876679381729723,
+      "split": "train",
+      "n": 50,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/ring_07/solution_snapshots.npz"
+    },
+    {
+      "id": "ring_08",
+      "family": "ring",
+      "params": {
+        "A": 0.310860854079774,
+        "r0": 0.18360376574235515,
+        "w": 0.0476710331090755,
+        "x_c": [
+          0.5,
+          0.5
+        ]
+      },
+      "sigma": 2.011922318935744,
+      "split": "train",
+      "n": 50,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/ring_08/solution_snapshots.npz"
+    },
+    {
+      "id": "ring_09",
+      "family": "ring",
+      "params": {
+        "A": 0.3260286336842252,
+        "r0": 0.23804974902237522,
+        "w": 0.04731367231688937,
+        "x_c": [
+          0.5,
+          0.5
+        ]
+      },
+      "sigma": 1.2645651891276546,
+      "split": "train",
+      "n": 50,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/ring_09/solution_snapshots.npz"
+    },
+    {
+      "id": "ring_10",
+      "family": "ring",
+      "params": {
+        "A": 0.32684611207125164,
+        "r0": 0.19339591673398684,
+        "w": 0.05166946097074671,
+        "x_c": [
+          0.5,
+          0.5
+        ]
+      },
+      "sigma": 3.8528509361210768,
+      "split": "train",
+      "n": 50,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/ring_10/solution_snapshots.npz"
+    },
+    {
+      "id": "ring_11",
+      "family": "ring",
+      "params": {
+        "A": 0.3946448399420023,
+        "r0": 0.26522678852588993,
+        "w": 0.04426535311383941,
+        "x_c": [
+          0.5,
+          0.5
+        ]
+      },
+      "sigma": 0.9569113858901245,
+      "split": "train",
+      "n": 50,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/ring_11/solution_snapshots.npz"
+    },
+    {
+      "id": "ring_12",
+      "family": "ring",
+      "params": {
+        "A": 0.5916989023554889,
+        "r0": 0.2504764532445492,
+        "w": 0.046285609345552065,
+        "x_c": [
+          0.5,
+          0.5
+        ]
+      },
+      "sigma": 0.9390209077578191,
+      "split": "train",
+      "n": 50,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/ring_12/solution_snapshots.npz"
+    },
+    {
+      "id": "ring_13",
+      "family": "ring",
+      "params": {
+        "A": 0.5829667032601433,
+        "r0": 0.2568866973674269,
+        "w": 0.04886583244821702,
+        "x_c": [
+          0.5,
+          0.5
+        ]
+      },
+      "sigma": 2.133249849075335,
+      "split": "train",
+      "n": 50,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/ring_13/solution_snapshots.npz"
+    },
+    {
+      "id": "ring_14",
+      "family": "ring",
+      "params": {
+        "A": 0.46213839644299154,
+        "r0": 0.22300138534779257,
+        "w": 0.048133692137525705,
+        "x_c": [
+          0.5,
+          0.5
+        ]
+      },
+      "sigma": 1.2385016369356439,
+      "split": "train",
+      "n": 50,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/ring_14/solution_snapshots.npz"
+    },
+    {
+      "id": "ring_15",
+      "family": "ring",
+      "params": {
+        "A": 0.306888495809328,
+        "r0": 0.19898559416179623,
+        "w": 0.051096121126396776,
+        "x_c": [
+          0.5,
+          0.5
+        ]
+      },
+      "sigma": 19.01498809646145,
+      "split": "train",
+      "n": 50,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/ring_15/solution_snapshots.npz"
+    },
+    {
+      "id": "mixture_16",
+      "family": "mixture",
+      "params": {
+        "a_rho": 0.17192282284399354,
+        "a_g": 0.141886123117516,
+        "w_x": 0.42040457802953696,
+        "w_y": 0.3400822373733355,
+        "k": 2,
+        "phi_x": 0.8260448761500635,
+        "phi_y": 1.1909325455580233
+      },
+      "sigma": 9.98655774006139,
+      "split": "train",
+      "n": 25,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/mixture_16/solution_snapshots.npz"
+    },
+    {
+      "id": "mixture_17",
+      "family": "mixture",
+      "params": {
+        "a_rho": 0.180936767587676,
+        "a_g": 0.12683477586389055,
+        "w_x": 0.4854939299363218,
+        "w_y": 0.5252855890857262,
+        "k": 2,
+        "phi_x": 1.8782116546488687,
+        "phi_y": 3.364717724281303
+      },
+      "sigma": 0.7248525777397742,
+      "split": "train",
+      "n": 25,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/mixture_17/solution_snapshots.npz"
+    },
+    {
+      "id": "mixture_18",
+      "family": "mixture",
+      "params": {
+        "a_rho": 0.23074273765450898,
+        "a_g": 0.1749435978741081,
+        "w_x": 0.5835744103957272,
+        "w_y": 0.5406326365037393,
+        "k": 1,
+        "phi_x": 1.6730395020050488,
+        "phi_y": 4.2176783848164945
+      },
+      "sigma": 1.1990387832633644,
+      "split": "train",
+      "n": 25,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/mixture_18/solution_snapshots.npz"
+    },
+    {
+      "id": "mixture_19",
+      "family": "mixture",
+      "params": {
+        "a_rho": 0.15415263505851112,
+        "a_g": 0.15507570907714532,
+        "w_x": 0.555132976392981,
+        "w_y": 0.5031376187748422,
+        "k": 1,
+        "phi_x": 1.331072589760747,
+        "phi_y": 1.6329774704990583
+      },
+      "sigma": 13.590079806551811,
+      "split": "train",
+      "n": 25,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/mixture_19/solution_snapshots.npz"
+    },
+    {
+      "id": "mixture_20",
+      "family": "mixture",
+      "params": {
+        "a_rho": 0.28596025441300277,
+        "a_g": 0.12208359540170566,
+        "w_x": 0.44171309569974737,
+        "w_y": 0.4309510625195321,
+        "k": 2,
+        "phi_x": 2.9506914433781115,
+        "phi_y": 4.793275603956187
+      },
+      "sigma": 0.5173412679767996,
+      "split": "train",
+      "n": 25,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/mixture_20/solution_snapshots.npz"
+    },
+    {
+      "id": "mixture_21",
+      "family": "mixture",
+      "params": {
+        "a_rho": 0.1859582435459172,
+        "a_g": 0.19544243386051002,
+        "w_x": 0.583408279736244,
+        "w_y": 0.3694995762106966,
+        "k": 2,
+        "phi_x": 5.237187010184339,
+        "phi_y": 2.5874839735831987
+      },
+      "sigma": 4.712136168160441,
+      "split": "train",
+      "n": 25,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/mixture_21/solution_snapshots.npz"
+    },
+    {
+      "id": "mixture_22",
+      "family": "mixture",
+      "params": {
+        "a_rho": 0.1657901154304581,
+        "a_g": 0.17289062881542228,
+        "w_x": 0.47121222182752487,
+        "w_y": 0.507688660587931,
+        "k": 1,
+        "phi_x": 1.359106894361255,
+        "phi_y": 3.0467101017148166
+      },
+      "sigma": 0.8988891884971006,
+      "split": "train",
+      "n": 25,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/mixture_22/solution_snapshots.npz"
+    },
+    {
+      "id": "mixture_23",
+      "family": "mixture",
+      "params": {
+        "a_rho": 0.2403291387997144,
+        "a_g": 0.19193957015536614,
+        "w_x": 0.41018682382088617,
+        "w_y": 0.5340861305558372,
+        "k": 2,
+        "phi_x": 1.6726339112300774,
+        "phi_y": 4.792597775626363
+      },
+      "sigma": 2.623361450805001,
+      "split": "train",
+      "n": 25,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/mixture_23/solution_snapshots.npz"
+    },
+    {
+      "id": "mixture_24",
+      "family": "mixture",
+      "params": {
+        "a_rho": 0.26936782321884034,
+        "a_g": 0.164917591076772,
+        "w_x": 0.5088313528989511,
+        "w_y": 0.4261780060883754,
+        "k": 2,
+        "phi_x": 5.750013002142919,
+        "phi_y": 6.167961953558632
+      },
+      "sigma": 4.998035558274978,
+      "split": "train",
+      "n": 25,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/mixture_24/solution_snapshots.npz"
+    },
+    {
+      "id": "mixture_25",
+      "family": "mixture",
+      "params": {
+        "a_rho": 0.2501363376347335,
+        "a_g": 0.10126023201091683,
+        "w_x": 0.5157933517907113,
+        "w_y": 0.31715638295445003,
+        "k": 2,
+        "phi_x": 3.4100423007973797,
+        "phi_y": 5.514154298677352
+      },
+      "sigma": 16.696983379516094,
+      "split": "train",
+      "n": 25,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/mixture_25/solution_snapshots.npz"
+    },
+    {
+      "id": "mixture_26",
+      "family": "mixture",
+      "params": {
+        "a_rho": 0.21625170103929836,
+        "a_g": 0.17271058301380404,
+        "w_x": 0.3039000586238829,
+        "w_y": 0.48391737760652054,
+        "k": 2,
+        "phi_x": 1.1631682854961565,
+        "phi_y": 2.9780934811041084
+      },
+      "sigma": 5.063195739314416,
+      "split": "train",
+      "n": 25,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/mixture_26/solution_snapshots.npz"
+    },
+    {
+      "id": "mixture_27",
+      "family": "mixture",
+      "params": {
+        "a_rho": 0.2223097038169009,
+        "a_g": 0.18084063834881026,
+        "w_x": 0.42178016935071927,
+        "w_y": 0.5878650895946164,
+        "k": 1,
+        "phi_x": 0.7056146251803651,
+        "phi_y": 3.051898467460918
+      },
+      "sigma": 4.742040729326875,
+      "split": "train",
+      "n": 25,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/mixture_27/solution_snapshots.npz"
+    },
+    {
+      "id": "mixture_28",
+      "family": "mixture",
+      "params": {
+        "a_rho": 0.16321196109386105,
+        "a_g": 0.10404285173642054,
+        "w_x": 0.5440563704774806,
+        "w_y": 0.3025534636292211,
+        "k": 2,
+        "phi_x": 1.5019505069341326,
+        "phi_y": 1.8779755885923157
+      },
+      "sigma": 3.707784810618543,
+      "split": "train",
+      "n": 25,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/mixture_28/solution_snapshots.npz"
+    },
+    {
+      "id": "mixture_29",
+      "family": "mixture",
+      "params": {
+        "a_rho": 0.19505731823675354,
+        "a_g": 0.15405106274770675,
+        "w_x": 0.3120495974037186,
+        "w_y": 0.42556360253953895,
+        "k": 1,
+        "phi_x": 4.540465395761898,
+        "phi_y": 4.873885273434889
+      },
+      "sigma": 2.123260484318057,
+      "split": "train",
+      "n": 25,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/mixture_29/solution_snapshots.npz"
+    },
+    {
+      "id": "mixture_30",
+      "family": "mixture",
+      "params": {
+        "a_rho": 0.23134956322277733,
+        "a_g": 0.10462039311565313,
+        "w_x": 0.5061076065952579,
+        "w_y": 0.5017830551322414,
+        "k": 1,
+        "phi_x": 2.5063726682557648,
+        "phi_y": 2.695324953907789
+      },
+      "sigma": 1.060717805517431,
+      "split": "train",
+      "n": 25,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/mixture_30/solution_snapshots.npz"
+    },
+    {
+      "id": "mixture_31",
+      "family": "mixture",
+      "params": {
+        "a_rho": 0.24000585792358795,
+        "a_g": 0.17860662012984022,
+        "w_x": 0.4481160274644078,
+        "w_y": 0.54246609744728,
+        "k": 2,
+        "phi_x": 4.725548332341554,
+        "phi_y": 0.8730502949890017
+      },
+      "sigma": 1.386526980294799,
+      "split": "train",
+      "n": 25,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/mixture_31/solution_snapshots.npz"
+    },
+    {
+      "id": "ex1_mixture_window",
+      "family": "mixture",
+      "params": {
+        "a_rho": 0.25,
+        "a_g": 0.15,
+        "w_x": 0.5,
+        "w_y": 0.4,
+        "k": 1,
+        "phi_x": 0.0,
+        "phi_y": 0.0
+      },
+      "sigma": 2.0,
+      "split": "train",
+      "n": 25,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/ex1_mixture_window/solution_snapshots.npz"
+    },
+    {
+      "id": "ex2_blob_window",
+      "family": "blob",
+      "params": {
+        "A": 0.5,
+        "w": 0.08,
+        "x_c": [
+          0.5,
+          0.5
+        ]
+      },
+      "sigma": 10.0,
+      "split": "train",
+      "n": 50,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/ex2_blob_window/solution_snapshots.npz"
+    },
+    {
+      "id": "ex3_ring_sigma8_window",
+      "family": "ring",
+      "params": {
+        "A": 0.5,
+        "r0": 0.25,
+        "w": 0.05,
+        "x_c": [
+          0.5,
+          0.5
+        ]
+      },
+      "sigma": 8.0,
+      "split": "train",
+      "n": 50,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.02,
+      "path": "data/optionC/train/ex3_ring_sigma8_window/solution_snapshots.npz"
+    },
+    {
+      "id": "ex1_mixture",
+      "family": "mixture",
+      "params": {
+        "a_rho": 0.25,
+        "a_g": 0.15,
+        "w_x": 0.5,
+        "w_y": 0.4,
+        "k": 1,
+        "phi_x": 0.0,
+        "phi_y": 0.0
+      },
+      "sigma": 2.0,
+      "split": "test",
+      "n": 25,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.01,
+      "path": "data/optionC/test_p15/ex1_mixture/solution_snapshots.npz"
+    },
+    {
+      "id": "ex2_blob",
+      "family": "blob",
+      "params": {
+        "A": 0.5,
+        "w": 0.08,
+        "x_c": [
+          0.5,
+          0.5
+        ]
+      },
+      "sigma": 10.0,
+      "split": "test",
+      "n": 50,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.01,
+      "path": "data/optionC/test_p15/ex2_blob/solution_snapshots.npz"
+    },
+    {
+      "id": "ex3_ring",
+      "family": "ring",
+      "params": {
+        "A": 0.5,
+        "r0": 0.25,
+        "w": 0.05,
+        "x_c": [
+          0.5,
+          0.5
+        ]
+      },
+      "sigma": 8.0,
+      "split": "test",
+      "n": 50,
+      "velocity": {
+        "kind": "polar_gl",
+        "n_theta": 128,
+        "n_r": 96
+      },
+      "dt": 0.002,
+      "final_time": 0.5,
+      "snapshot_dt": 0.01,
+      "path": "data/optionC/test_p15/ex3_ring/solution_snapshots.npz"
+    }
+  ],
+  "note": "v3: Ex3 is ring sigma=8 (window copy of test_p15/ex3_ring); tests are test_p15 (50^2, degree 15)"
+}
