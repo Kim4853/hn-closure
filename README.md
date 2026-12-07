@@ -1,8 +1,8 @@
-# HN closure: hyperbolic data-driven moment closure for the 2D linear Boltzmann equation
+# HN closure: machine learning moment closure with enforced hyperbolicity for the 2D linear Boltzmann equation
 
 Code, trained weights and training manifests for
 
-> B. Kim, J. Zhang and G. Lin, *Machine-learned moment closures with guaranteed hyperbolicity for multidimensional Boltzmann transport* (submitted).
+> B. Kim, J. Zhang and G. Lin, *Machine learning moment closure for the Boltzmann transport equation with enforced hyperbolicity* (submitted).
 
 The HN (hyperbolic neural) closure closes the third-order Hermite moment system (ten moments) of the
 two-dimensional linear Boltzmann equation
@@ -136,7 +136,7 @@ scripts/04_make_figures.sh runs/eval checkpoints/training_history results
 ```bibtex
 @article{KimZhangLin2026HN,
   author  = {Kim, Bongseok and Zhang, Jiahao and Lin, Guang},
-  title   = {Machine-learned moment closures with guaranteed hyperbolicity for multidimensional Boltzmann transport},
+  title   = {Machine learning moment closure for the Boltzmann transport equation with enforced hyperbolicity},
   year    = {2026},
   note    = {Submitted}
 }
