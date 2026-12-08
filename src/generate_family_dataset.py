@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Batch driver for the Option-C dataset: randomized trajectories of the three IC families plus
-the three held-out test references. Writes <root>/manifest.json.
+the reference solutions of the three experiments. Writes <root>/manifest.json.
 
-Split is by trajectory and stratified per family. Held-out test parameters/sigma are never sampled.
+The randomized trajectories never reuse the initial-condition parameters and sigma of the experiment
+references. The experiment trajectories themselves are added to the training data later
+(make_manifest_v2.py / make_manifest_v3.py), as stated in the paper.
 """
 
 from __future__ import annotations

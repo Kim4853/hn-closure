@@ -20,7 +20,7 @@ import torch
 from numpy.polynomial.legendre import leggauss, legvander, legder, legval
 
 from generate_linear_bte_2d_family_dvm import velocity_grid, initial_ratio
-from m1_dg_solver import build_element_matrices
+from dg_element_matrices import build_element_matrices
 from make_test_refs_p15 import CASES
 
 device = torch.device("cuda")

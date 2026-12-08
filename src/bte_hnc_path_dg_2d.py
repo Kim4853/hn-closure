@@ -13,7 +13,7 @@ import numpy as np
 import torch
 from numpy.polynomial.legendre import leggauss, legvander, legder, legval
 
-from m1_dg_solver import build_element_matrices
+from dg_element_matrices import build_element_matrices
 from train_linear_bte_hnc_2d_n3 import fixed_transport
 
 

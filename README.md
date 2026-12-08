@@ -2,7 +2,7 @@
 
 Code, trained weights and training manifests for
 
-> B. Kim, J. Zhang and G. Lin, *Hyperbolic machine learning moment closure for the Boltzmann transport equation* (submitted).
+> B. Kim, J. Zhang and G. Lin, *Hyperbolic machine learning moment closure for the Boltzmann transport equation* (submitted). Preprint: [arXiv:2611.14894](https://arxiv.org/abs/2611.14894).
 
 The HN (hyperbolic neural) closure closes the third-order Hermite moment system (ten moments) of the
 two-dimensional linear Boltzmann equation
@@ -52,7 +52,7 @@ src/                               Python modules (run from the repository root)
 | `train_linear_bte_hnc_2d_n3.py` | HN network (shared symmetrizer, symmetric completion, bounded speeds), loss and training loop |
 | `bte_hnc_path_dg_2d.py` | partially conservative DG solver with learned or classical $P_N$ closures |
 | `run_hnc_path_dg_2d_snapshots.py` | runs one DG simulation and compares it with the DVM reference |
-| `m1_dg_solver.py` | DG element matrices (shared with our M1 solver) |
+| `dg_element_matrices.py` | modal DG element matrices (tensor-product Legendre basis) |
 | `generate_linear_bte_2d_family_dvm.py` | DVM solver (polar Gauss–Legendre velocity grid, Fourier in space) and Hermite projection |
 | `generate_linear_bte_2d_multimode_density_dvm_deg7.py` | Hermite basis and moment index helpers |
 | `generate_family_dataset.py`, `make_manifest_v2.py`, `make_manifest_v3.py` | randomized initial-condition families and training manifests |
@@ -81,7 +81,7 @@ All commands are run from the repository root.
 scripts/01_generate_data.sh 12        # 12 worker processes
 ```
 
-The generated data are also archived at <!-- TODO: Zenodo DOI --> and can be extracted into `data/optionC/` instead.
+A Zenodo archive of the generated data will be linked here at publication.
 
 **2. Training** (two stages of 160 epochs, about 4.1 h on one RTX 4090):
 
@@ -137,8 +137,8 @@ scripts/04_make_figures.sh runs/eval checkpoints/training_history results
 @article{KimZhangLin2026HN,
   author  = {Kim, Bongseok and Zhang, Jiahao and Lin, Guang},
   title   = {Hyperbolic machine learning moment closure for the Boltzmann transport equation},
-  year    = {2026},
-  note    = {Submitted}
+  journal = {arXiv preprint arXiv:2611.14894},
+  year    = {2026}
 }
 ```
 
